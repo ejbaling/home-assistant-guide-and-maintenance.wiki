@@ -8,3 +8,4 @@ http:
   trusted_proxies:
     - 127.0.0.1
 ```
+5. Restart the system running Home Assistant.
